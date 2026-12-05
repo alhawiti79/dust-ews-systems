@@ -1,0 +1,6 @@
+data/raw/
+*.key
+.openaq_key
+.env
+__pycache__/
+*.pyc

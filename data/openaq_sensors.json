@@ -1,0 +1,263 @@
+[
+ {
+  "loc": 7479,
+  "name": "Manama",
+  "provider": "AirNow",
+  "lat": 26.204697,
+  "lon": 50.570833,
+  "sensor": 22562,
+  "param": "pm25"
+ },
+ {
+  "loc": 369953,
+  "name": "Bida Zayed",
+  "provider": "Abu Dhabi",
+  "lat": 23.652199,
+  "lon": 53.70379,
+  "sensor": 2084190,
+  "param": "pm10"
+ },
+ {
+  "loc": 369954,
+  "name": "Khadeeja School",
+  "provider": "Abu Dhabi",
+  "lat": 24.48188,
+  "lon": 54.369138,
+  "sensor": 2084160,
+  "param": "pm10"
+ },
+ {
+  "loc": 369955,
+  "name": "Liwa",
+  "provider": "Abu Dhabi",
+  "lat": 23.09569,
+  "lon": 53.60639,
+  "sensor": 2084222,
+  "param": "pm10"
+ },
+ {
+  "loc": 369957,
+  "name": "Hamdan Street",
+  "provider": "Abu Dhabi",
+  "lat": 24.48889,
+  "lon": 54.36369,
+  "sensor": 2084155,
+  "param": "pm10"
+ },
+ {
+  "loc": 369958,
+  "name": "Mussafah",
+  "provider": "Abu Dhabi",
+  "lat": 24.34715,
+  "lon": 54.5028,
+  "sensor": 2084211,
+  "param": "pm10"
+ },
+ {
+  "loc": 369960,
+  "name": "Sweihan",
+  "provider": "Abu Dhabi",
+  "lat": 24.466506,
+  "lon": 55.34282475,
+  "sensor": 2084231,
+  "param": "pm10"
+ },
+ {
+  "loc": 369961,
+  "name": "Khalifa City A",
+  "provider": "Abu Dhabi",
+  "lat": 24.419899,
+  "lon": 54.57809,
+  "sensor": 2084225,
+  "param": "pm10"
+ },
+ {
+  "loc": 369962,
+  "name": "Gayathi",
+  "provider": "Abu Dhabi",
+  "lat": 23.83549,
+  "lon": 52.81029,
+  "sensor": 2084172,
+  "param": "pm10"
+ },
+ {
+  "loc": 369963,
+  "name": "Al Maqtaa",
+  "provider": "Abu Dhabi",
+  "lat": 24.40349,
+  "lon": 54.51599,
+  "sensor": 2084162,
+  "param": "pm10"
+ },
+ {
+  "loc": 369965,
+  "name": "Ruwais",
+  "provider": "Abu Dhabi",
+  "lat": 24.09079,
+  "lon": 52.75479,
+  "sensor": 2084213,
+  "param": "pm10"
+ },
+ {
+  "loc": 369966,
+  "name": "Baniyas School",
+  "provider": "Abu Dhabi",
+  "lat": 24.32129,
+  "lon": 54.63589,
+  "sensor": 2084164,
+  "param": "pm10"
+ },
+ {
+  "loc": 369967,
+  "name": "Habshan South",
+  "provider": "Abu Dhabi",
+  "lat": 23.750399,
+  "lon": 53.745199,
+  "sensor": 2084186,
+  "param": "pm10"
+ },
+ {
+  "loc": 369968,
+  "name": "Al Ain Islamic Institute",
+  "provider": "Abu Dhabi",
+  "lat": 24.219,
+  "lon": 55.7348,
+  "sensor": 2084170,
+  "param": "pm10"
+ },
+ {
+  "loc": 369969,
+  "name": "Zakher",
+  "provider": "Abu Dhabi",
+  "lat": 24.163390000000003,
+  "lon": 55.70209,
+  "sensor": 2084196,
+  "param": "pm10"
+ },
+ {
+  "loc": 369972,
+  "name": "Al Tawia",
+  "provider": "Abu Dhabi",
+  "lat": 24.25909,
+  "lon": 55.70479,
+  "sensor": 2084226,
+  "param": "pm10"
+ },
+ {
+  "loc": 369973,
+  "name": "E11+Road",
+  "provider": "Abu Dhabi",
+  "lat": 24.035099,
+  "lon": 53.88529,
+  "sensor": 2084179,
+  "param": "pm10"
+ },
+ {
+  "loc": 369974,
+  "name": "Al Mafraq",
+  "provider": "Abu Dhabi",
+  "lat": 24.28697,
+  "lon": 54.58610000000001,
+  "sensor": 2084241,
+  "param": "pm10"
+ },
+ {
+  "loc": 1285339,
+  "name": "SPARTAN - Abu Dhabi",
+  "provider": "SPARTAN Network",
+  "lat": 24.4416,
+  "lon": 54.6166,
+  "sensor": 6566246,
+  "param": "pm25"
+ },
+ {
+  "loc": 7673,
+  "name": "Jeddah",
+  "provider": "AirNow",
+  "lat": 21.543486,
+  "lon": 39.172989,
+  "sensor": 22309,
+  "param": "pm25"
+ },
+ {
+  "loc": 8688,
+  "name": "Dhahran",
+  "provider": "AirNow",
+  "lat": 26.276861,
+  "lon": 50.147232,
+  "sensor": 25222,
+  "param": "pm25"
+ },
+ {
+  "loc": 3185012,
+  "name": "Riyadh",
+  "provider": "AirGradient",
+  "lat": 24.849905766381248,
+  "lon": 46.63332079253333,
+  "sensor": 11083981,
+  "param": "pm10"
+ },
+ {
+  "loc": 3185012,
+  "name": "Riyadh",
+  "provider": "AirGradient",
+  "lat": 24.849905766381248,
+  "lon": 46.63332079253333,
+  "sensor": 11083984,
+  "param": "pm25"
+ },
+ {
+  "loc": 3186714,
+  "name": "Jebel Heights",
+  "provider": "AirGradient",
+  "lat": 26.2810058,
+  "lon": 50.1084042,
+  "sensor": 11088143,
+  "param": "pm10"
+ },
+ {
+  "loc": 3186714,
+  "name": "Jebel Heights",
+  "provider": "AirGradient",
+  "lat": 26.2810058,
+  "lon": 50.1084042,
+  "sensor": 11088140,
+  "param": "pm25"
+ },
+ {
+  "loc": 309834,
+  "name": "Doha",
+  "provider": "AirNow",
+  "lat": 25.3337,
+  "lon": 51.22953,
+  "sensor": 1757563,
+  "param": "pm25"
+ },
+ {
+  "loc": 369959,
+  "name": "Al Ain Street",
+  "provider": "Abu Dhabi",
+  "lat": 24.22579,
+  "lon": 55.76579,
+  "sensor": 2084207,
+  "param": "pm10"
+ },
+ {
+  "loc": 369971,
+  "name": "Al Qua'a",
+  "provider": "Abu Dhabi",
+  "lat": 23.53109,
+  "lon": 55.48589,
+  "sensor": 2084215,
+  "param": "pm10"
+ },
+ {
+  "loc": 8103,
+  "name": "Kuwait City",
+  "provider": "AirNow",
+  "lat": 29.292317,
+  "lon": 48.047679,
+  "sensor": 23491,
+  "param": "pm25"
+ }
+]

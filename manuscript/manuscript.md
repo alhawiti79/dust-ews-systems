@@ -1,6 +1,8 @@
 # Dust Warnings with Statistical Guarantees: A Risk-Controlled, Transport-Aware Early-Warning System for Dust Episodes in Saudi and Gulf Cities
 
-Khaled M. Alhawiti (University of Tabuk)
+Khaled M. Alhawiti
+
+Department of Computer Science, Faculty of Computers and Information Systems, University of Tabuk, Tabuk 47313, Saudi Arabia; khalhawiti@ut.edu.sa
 
 *Draft for MDPI Systems. Every number in Results comes from `src/run_experiments.py` in https://github.com/alhawiti79/dust-ews-systems. Placeholders in [brackets] are filled only from those outputs.*
 
@@ -51,6 +53,15 @@ Data are split chronologically: training before 2025, calibration in 2025, testi
 
 ## 5. Conclusions
 [Pending.]
+
+## Back Matter
+**Funding:** This research received no external funding.
+
+**Data Availability Statement:** All data are open: CAMS forecasts (Copernicus Atmosphere Data Store), METAR reports (Iowa Environmental Mesonet), and PM10 observations (OpenAQ). Code: https://github.com/alhawiti79/dust-ews-systems.
+
+**Use of Artificial Intelligence:** AI-assisted tools were used to help with code development and language editing. The author reviewed and verified all content, analyses and references, and takes full responsibility for the manuscript.
+
+**Conflicts of Interest:** The author declares no conflicts of interest.
 
 ## References (verified)
 - Alhawiti, K.M. A Physics-Informed Multimodal Deep Learning Framework for City-Scale Air-Quality and Health-Risk Prediction. *Systems* 2026, 14, 320. https://doi.org/10.3390/systems14030320

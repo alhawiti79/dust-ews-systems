@@ -19,7 +19,7 @@ body=[f'I am pleased to submit the manuscript entitled "{TITLE}" for considerati
 for b in body: d.add_paragraph(b)
 d.save(H/'Cover_Letter_Systems.docx')
 d=doc(); d.add_heading('Suggested reviewers (enter in the MDPI submission system, not in the cover letter)',2)
-R=[('Prof. Yinon Rudich','Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot 76100, Israel','yinon.rudich@weizmann.ac.il','+972-8-934-4237','https://weizmann.ac.il/EPS/Rudich/','Machine-learning early warning of dust events in the Middle East and CAMS PM10 correction (references 5 and 6 of the manuscript).'),
+R=[('Prof. Ashraf Farahat','Department of Physics, King Fahd University of Petroleum & Minerals (KFUPM), Dhahran, Saudi Arabia','ashraf.farahat@kfupm.edu.sa','+966-13-860-7290','https://physics.kfupm.edu.sa/People/faculty/faculty-details/dr.-ashraf-mohamed-samir-farahat','Dust storms, aerosol remote sensing and their effects over Saudi Arabia.'),
    ('Dr. Diana Francis','Associate Professor, Department of Earth Science, Khalifa University, Abu Dhabi, United Arab Emirates','diana.francis@ku.ac.ae','+971 2 312 3333 (university switchboard)','https://www.ku.ac.ae/college-people/dr-diana-francis','Dust storms, aerosols and air quality in the Middle East and the UAE.'),
    ('Prof. Stephen Bates','Assistant Professor, Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, Cambridge, MA, USA','s_bates@mit.edu','not listed','https://stephenbates19.github.io/','Conformal prediction and Conformal Risk Control (references 10 and 13 of the manuscript).')]
 for n,a,e,ph,w,why in R:
